@@ -3,8 +3,8 @@ from supabase import create_client, Client
 import datetime
 
 # 1. Supabase 연결 설정 (Secrets에서 안전하게 불러오기)
-url: str = st.secrets["https://gmzzgqyyfocucbbegznj.supabase.co"]
-key: str = st.secrets["sb_publishable_bifIBDuM3xa2tZ8Kh5GWqQ_D2gY7t4r"]
+url: str = st.secrets["SUPABASE_URL"]
+key: str = st.secrets["SUPABASE_KEY"]
 supabase: Client = create_client(url, key)
 
 # 화면 상단 제목 및 설명
